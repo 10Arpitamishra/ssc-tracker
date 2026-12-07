@@ -1,0 +1,9 @@
+{
+  "name": "SSC CGL Tier I Tracker",
+  "short_name": "SSC Tracker",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#FAF7F2",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
